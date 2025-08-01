@@ -1,0 +1,12 @@
+# Ignore virtual environment
+venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Ignore environment variables
+.env
+
+# VS Code settings (optional)
+.vscode/
